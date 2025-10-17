@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flipkart</title>
+
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    .nav-search input {
+      padding-left: 40px;
+    }
+
+    .nav-search i {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: gray;
+    }
+
+    .nav-icon-link {
+      color: black;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+
+    .category-row img {
+      display: block;
+      margin: 10px auto;
+    }
+
+    .category-row .col {
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .carousel-item img {
+      height: 300px;
+      object-fit: cover;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+ 
+  <nav class="bg-info py-3">
+    <div class="container-fluid d-flex align-items-center justify-content-between flex-wrap">
+
+      
+      <img src="filp.jpeg" alt="Logo" style="width: 140px; height: 55px;">
+
+      
+      <form class="d-flex flex-grow-1 mx-3 position-relative nav-search" style="max-width: 500px;">
+        <input class="form-control me-2" type="search" placeholder="Search for Products, Brands and More"
+          aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </form>
+
+      
+      <div class="dropdown me-3">
+        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+          aria-expanded="false">
+          <i class="fa-regular fa-circle-user"></i> Login
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-circle-user"></i> New customer - Sign Up</a></li>
+          <hr>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-circle-user"></i> My Profile</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-plus"></i> Flipkart Plus Zone</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-sort"></i> Orders</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-heart"></i> Wishlist</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-gift"></i> Rewards</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-credit-card"></i> Gift cards</a></li>
+        </ul>
+      </div>
+
+      
+      <a href="#" class="nav-icon-link"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+
+      
+      <a href="#" class="nav-icon-link"><i class="fa-solid fa-box-open"></i> Become a Seller</a>
+
+     
+      <div class="dropdown">
+        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+          aria-expanded="false">
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#"><i class="fa-regular fa-bell"></i> Notification Preferences</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-headphones"></i> 24x7 Customer Care</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-chart-line"></i> Advertise</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fa-solid fa-download"></i> Download App</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div class="container-fluid mt-3 category-row">
+    <div class="row justify-content-around">
+      <div class="col"><img src="scooty.jpeg" width="60"><br>Minutes</div>
+      <div class="col"><img src="phone.jpeg" width="80"><br>Mobiles & Tablets</div>
+      <div class="col"><img src="wash.jpeg" width="80"><br>TVs & Appliances</div>
+      <div class="col"><img src="tab.jpeg" width="100"><br>Electronics</div>
+      <div class="col"><img src="fashnion.jpeg" width="80"><br>Fashion</div>
+      <div class="col"><img src="home.jpeg" width="80"><br>Home & Kitchen</div>
+      <div class="col"><img src="game.jpeg" width="80"><br>Beauty & Toys</div>
+      <div class="col"><img src="fun.jpeg" width="100"><br>Furniture</div>
+      <div class="col"><img src="flight.jpeg" width="80"><br>Flight Bookings</div>
+      <div class="col"><img src="food.jpeg" width="80"><br>Grocery</div>
+    </div>
+  </div>
+
+  <div id="carouselExample" class="carousel slide mt-4">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="jio.jpeg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="cooker.jpeg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="festival.jpeg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="cal.jpeg" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>

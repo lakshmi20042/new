@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cat</title>
+</head>
+<style>
+    .main {
+        border: 1px solid;
+        width: 500px;
+        height: 510px;
+        background-color: black;
+        margin-top: 40px;
+
+    }
+
+    .box2 {
+        border: 1px solid;
+        width: 200px;
+        height: 170px;
+        background-color: gray;
+        margin-top: 20px;
+    }
+
+    #off {
+        background-color: red;
+        color: white;
+    }
+
+    #on {
+        background-color: green;
+        color: white;
+    }
+
+    h1 {
+        color: white;
+    }
+</style>
+
+<body>
+    <center>
+        <div class="main">
+            <div class="box">
+                <img src="bulb-on.png" id="bulb-on" style="width:150px;height:150px;">
+            </div>
+            <div class="box1">
+                <img src="cat.png" id="cat" style="width: 100px;height: 100px;" </div>
+                <div class="box2">
+                    <h1 id="switchstatus">switch on</h1>
+                    <button id="off" onclick="switchoff()">OFF</button><br><br>
+                    <button id="on" onclick="switchon()">ON</button>
+                </div>
+            </div>
+            <script>
+                function switchoff() {
+                    document.getElementById("bulb-on").src = "bulb-off.png";
+                    document.getElementById("cat").src = "eyes.png";
+                    document.getElementById("switchstatus").textContent = "switched off";
+                }
+                function switchon() {
+                    document.getElementById("bulb-on").src = "bulb-on.png";
+                    document.getElementById("cat").src = "cat.png";
+                    document.getElementById("switchstatus").textContent = "switch on";
+                }
+            </script>
+
+    </center>
+</body>
+
+</html>
